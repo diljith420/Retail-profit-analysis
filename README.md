@@ -1,4 +1,7 @@
 # Retail Profit Analysis
+## 🚀 Live Demo
+**[Open Retail Profit Analysis →](https://retail-profit-analysis-fx3nrbwa3njdxx9xzctufx.streamlit.app/)**
+
 
 A Streamlit web application for exploring synthetic retail order data, comparing regression models for profit prediction, and testing discount scenarios[cite: 1].
 
